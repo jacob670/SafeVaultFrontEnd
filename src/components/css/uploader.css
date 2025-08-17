@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Arsenal+SC:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    background-color: #e8f0db;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100vh;
+    padding-top: 50px;
+}
+
+.header {
+    text-decoration: none; 
+    display: inline-block; 
+    padding: 5px; 
+    background-color: #e8f0db; 
+    border-radius: 3px; 
+    color: #1a2a6c;
+    transition: background-color 0.3s ease, transform 0.3s ease; 
+    font-size: 100px;
+}
+
+.header:hover {
+    background-color: #e8f0db; /* Darker background color on hover */
+    transform: scale(1.1); 
+}
+
+.password-message {
+    font-family: 'Inter', sans-serif;
+    color: #FFFAFA;
+}
+
+h1 {
+    font-family: 'Arsenal SC', serif;
+    color: #000000;
+    margin-bottom: 20px;
+    font-size: 50px;
+}
+
+.form-container {
+    background-color: #95ba5e;
+    padding: 10px 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    width: 300px;
+}
+
+.form-group {
+    margin-bottom: 45px;
+    text-align: left;
+}
+
+.form-group label {
+    font-family: 'Inter', sans-serif;
+    color: #000000;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid #61dafb;
+    font-family: 'Inter', sans-serif;
+}
+
+.submit-button {
+    background-color: #333333;
+    color: #FFFAFA;
+    font-weight: bold;
+    font-family: 'Inter', sans-serif;
+    font-size: large;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+    background-color: #e8f0db;
+    color: #333333;
+}
+
+p {
+    color: #000000;
+}
+
+
+.home-header {
+    font-size: 30px;
+}
+
+.link {
+    text-decoration: none; 
+    display: inline-block; 
+    padding: 10px; 
+    background-color: #e8f0db; 
+    border-radius: 5px; 
+    color: #95ba5e;
+    transition: background-color 0.3s ease, transform 0.3s ease; 
+    font-size: 30px;
+}
+  
+.link:hover {
+    background-color: #e8f0db; /* Darker background color on hover */
+    transform: scale(1.1); 
+}
